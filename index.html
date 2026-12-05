@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#dcefe0" />
+    <meta name="description" content="usagi — a little bunny, a very big forest." />
+    <title>usagi — a little forest adventure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="experience">
+      <div id="scene" aria-hidden="true"></div>
+      <div class="mist mist--one"></div>
+      <div class="mist mist--two"></div>
+      <div class="grain"></div>
+
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="usagi home"><span class="brand-mark">う</span><span>little forest studio</span></a>
+        <div class="top-note"><span class="status-dot"></span> a cozy world is waiting</div>
+      </header>
+
+      <section class="intro" aria-labelledby="game-title">
+        <p class="eyebrow"><span>✿</span> take the scenic route <span>✿</span></p>
+        <h1 id="game-title">usagi<span class="title-sparkle">✦</span></h1>
+        <p class="subtitle">a little bunny, a very big forest.</p>
+        <p class="description">Follow the fireflies, find a quiet place<br class="desktop-break" /> beneath the trees, and see where the path goes.</p>
+
+        <div class="actions">
+          <button class="button button--primary" id="start-button"><span>Begin your journey</span><span class="button-arrow">↗</span></button>
+          <div class="secondary-actions">
+            <button class="button button--soft" id="settings-button"><span class="button-icon">⚙</span> Settings</button>
+            <button class="button button--soft" id="difficulty-button"><span class="button-icon">☘</span> <span id="difficulty-label">Easy breezy</span><span class="tiny-chevron">⌄</span></button>
+          </div>
+        </div>
+
+        <div class="skin-picker">
+          <div class="skin-copy"><span class="skin-title">Pick your little bun</span><span class="skin-caption">you can always change later</span></div>
+          <div class="skin-options" role="group" aria-label="Choose bunny skin">
+            <button class="skin-swatch is-selected" data-skin="cream" aria-label="Cream bunny" title="Cream bunny"><span class="swatch swatch--cream">♡</span></button>
+            <button class="skin-swatch" data-skin="cocoa" aria-label="Cocoa bunny" title="Cocoa bunny"><span class="swatch swatch--cocoa">♡</span></button>
+            <button class="skin-swatch" data-skin="pink" aria-label="Pink bunny" title="Pink bunny"><span class="swatch swatch--pink">♡</span></button>
+            <button class="skin-swatch" data-skin="mint" aria-label="Mint bunny" title="Mint bunny"><span class="swatch swatch--mint">♡</span></button>
+          </div>
+        </div>
+      </section>
+
+      <div class="scene-label"><span class="label-line"></span><span>mosswood clearing</span><span class="label-coords">001 · 014</span></div>
+      <footer class="footer"><span>made for slow days <span class="heart">♥</span></span><span class="footer-right">WASD to wander <i>·</i> take your time</span></footer>
+
+      <dialog class="settings-dialog" id="settings-dialog">
+        <button class="dialog-close" id="close-settings" aria-label="Close settings">×</button>
+        <p class="eyebrow">make yourself at home</p><h2>Settings</h2>
+        <div class="setting-row"><div><strong>Forest mood</strong><small>Choose your light</small></div><div class="segmented"><button class="is-active" data-mode="light">☀ Light</button><button data-mode="dark">☾ Dusk</button></div></div>
+        <div class="setting-row"><div><strong>Playing on</strong><small>Controls can be changed later</small></div><div class="segmented"><button class="is-active" data-device="pc">⌨ PC</button><button data-device="mobile">▯ Mobile</button></div></div>
+        <p class="dialog-note">More cozy settings are coming soon.</p>
+      </dialog>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
